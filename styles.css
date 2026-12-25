@@ -121,3 +121,235 @@ button, input {
     font-size: 25px;
   }
 }
+
+/* NEURAL AI - PREMIUM DASHBOARD */
+
+.dashboard {
+  width: 100%;
+  max-width: 760px;
+  min-height: 100vh;
+  margin: auto;
+  padding: 25px 20px 110px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 42px;
+}
+
+.brand {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.brand span {
+  color: var(--cyan);
+}
+
+.topbar small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.profile {
+  width: 44px;
+  height: 44px;
+  border-radius: 15px;
+  border: 1px solid rgba(49,217,255,.4);
+  background: #142a43;
+  color: var(--cyan);
+  font-weight: 800;
+  font-size: 20px;
+}
+
+.welcome {
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  color: var(--cyan);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 13px;
+}
+
+.welcome h1 {
+  font-size: clamp(32px, 8vw, 48px);
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+}
+
+.welcome h1 span {
+  color: var(--cyan);
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+  margin-top: 13px;
+}
+
+.quick-card {
+  padding: 23px;
+  border-radius: 23px;
+  border: 1px solid rgba(49,217,255,.22);
+  background: linear-gradient(130deg,#142c49,#101a2d);
+  box-shadow: 0 12px 35px rgba(0,0,0,.2);
+  margin-bottom: 35px;
+}
+
+.quick-card h2 {
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.quick-card p:not(.eyebrow) {
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 19px;
+}
+
+.primary-button {
+  width: 100%;
+  cursor: pointer;
+}
+
+.section {
+  margin-top: 30px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.section-heading h2 {
+  font-size: 20px;
+}
+
+.section-heading span {
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.tool-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.tool-card {
+  position: relative;
+  min-width: 0;
+  min-height: 145px;
+  text-align: left;
+  padding: 16px 13px;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  background: linear-gradient(145deg,#17263b,#0d1625);
+  color: var(--text);
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.tool-card:active {
+  transform: scale(.97);
+  border-color: var(--cyan);
+}
+
+.tool-icon {
+  display: block;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.tool-card strong {
+  display: block;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.tool-card small {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.5;
+  margin-top: 6px;
+}
+
+.arrow {
+  position: absolute;
+  top: 13px;
+  right: 12px;
+  color: var(--cyan);
+  font-size: 13px;
+}
+
+.bottom-nav {
+  position: fixed;
+  z-index: 10;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 24px);
+  max-width: 520px;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 5px;
+  border: 1px solid rgba(49,217,255,.2);
+  border-radius: 20px;
+  background: rgba(10,17,29,.94);
+  backdrop-filter: blur(20px);
+}
+
+.bottom-nav button {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 19px;
+  cursor: pointer;
+}
+
+.bottom-nav button.active {
+  color: var(--cyan);
+}
+
+.bottom-nav small {
+  display: block;
+  font-size: 9px;
+  margin-top: 4px;
+}
+
+.page {
+  max-width: 700px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+.page h1 {
+  font-size: 30px;
+  margin: 15px 0;
+}
+
+.back-button {
+  background: var(--surface);
+  color: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 17px;
+  margin-bottom: 35px;
+}
+
+@media (max-width: 360px) {
+  .tool-grid {
+    grid-template-columns: 1fr;
+  }
+}
