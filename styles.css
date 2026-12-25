@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg: #080d18;
+  --surface: #101827;
+  --surface-light: #172338;
+  --cyan: #31d9ff;
+  --blue: #477bff;
+  --text: #f4f8ff;
+  --muted: #8998ad;
+  --border: rgba(130, 170, 220, 0.14);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 50% 0%, #14294b 0%, transparent 48%),
+    var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+button, input {
+  font: inherit;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.loading-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 24px;
+}
+
+.neural-logo {
+  width: 82px;
+  height: 82px;
+  display: grid;
+  place-items: center;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #173b62, #10213b);
+  border: 1px solid rgba(49, 217, 255, 0.5);
+  color: var(--cyan);
+  font-size: 46px;
+  font-weight: 800;
+  box-shadow:
+    0 0 35px rgba(49, 217, 255, 0.22),
+    inset 0 0 20px rgba(49, 217, 255, 0.08);
+  margin-bottom: 25px;
+}
+
+.loading-screen h1 {
+  font-size: 29px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  background: linear-gradient(90deg, #fff, var(--cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.loading-screen p {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.loading-indicator {
+  width: 38px;
+  height: 38px;
+  margin-top: 35px;
+  border: 3px solid rgba(49, 217, 255, 0.15);
+  border-top-color: var(--cyan);
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.card {
+  background: linear-gradient(
+    145deg,
+    rgba(23, 35, 56, 0.95),
+    rgba(12, 21, 36, 0.95)
+  );
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.primary-button {
+  background: linear-gradient(100deg, #168fca, #426cff);
+  border: none;
+  border-radius: 14px;
+  color: white;
+  padding: 15px 20px;
+  font-weight: 700;
+  box-shadow: 0 5px 25px rgba(49, 145, 255, 0.2);
+}
+
+@media (max-width: 480px) {
+  .loading-screen h1 {
+    font-size: 25px;
+  }
+}
